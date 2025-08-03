@@ -1,0 +1,4 @@
+discord.py
+redis
+google-generativeai
+python-dotenv
